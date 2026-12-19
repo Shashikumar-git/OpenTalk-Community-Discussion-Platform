@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-11T12:51:08.327684+00:00", "decision": "allow-unverified", "reason": "Provisional workspace-scoped session has no task-specific acceptance criteria; stopping as UNVERIFIED, not as verified completion"}
+{"timestamp": "2026-12-11T12:56:29.196215+00:00", "decision": "allow-unverified", "reason": "Provisional workspace-scoped session has no task-specific acceptance criteria; stopping as UNVERIFIED, not as verified completion"}
+{"timestamp": "2026-12-11T12:58:39.261576+00:00", "decision": "allow-unverified", "reason": "Provisional workspace-scoped session has no task-specific acceptance criteria; stopping as UNVERIFIED, not as verified completion"}
+{"timestamp": "2026-12-11T13:09:28.580170+00:00", "decision": "continue", "reason": "Completion gate: Antigravity reports active background work."}
+{"timestamp": "2026-12-11T13:12:49.749695+00:00", "decision": "continue", "reason": "Completion gate: Antigravity reports active background work."}
+{"timestamp": "2026-12-11T13:14:30.926443+00:00", "decision": "allow-unverified", "reason": "Provisional workspace-scoped session has no task-specific acceptance criteria; stopping as UNVERIFIED, not as verified completion"}
